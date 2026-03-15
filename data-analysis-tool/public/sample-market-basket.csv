@@ -1,0 +1,21 @@
+product_a,product_b,support,confidence,lift
+Laptop,Mouse,0.35,0.82,2.45
+Laptop,External SSD,0.28,0.75,2.15
+Monitor,Keyboard,0.42,0.88,2.10
+Mouse,USB Hub,0.31,0.80,1.95
+Keyboard,Monitor,0.38,0.85,2.05
+External SSD,USB Cable,0.25,0.72,1.85
+Laptop,Monitor,0.48,0.91,2.35
+Mouse,Laptop,0.35,0.78,2.30
+Keyboard,Mouse,0.40,0.86,2.12
+Monitor,External SSD,0.22,0.65,1.75
+USB Hub,Cable,0.18,0.58,1.60
+Laptop,Keyboard,0.32,0.76,2.05
+Monitor,Mouse,0.38,0.84,2.08
+External SSD,External Monitor,0.15,0.62,1.50
+Cable,USB Hub,0.20,0.68,1.72
+Keyboard,External SSD,0.24,0.70,1.80
+Mouse,External Monitor,0.19,0.61,1.65
+Laptop,USB Hub,0.26,0.73,1.90
+Monitor,Laptop,0.45,0.89,2.32
+Cable,Keyboard,0.22,0.66,1.78
